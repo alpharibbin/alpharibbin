@@ -48,3 +48,8 @@
 - 🔹 **Secure Desktop Exam Suite (ExamPro)** — Flutter · Encryption  
 - 🔹 **AI Code Converter Platform** — Next.js · TypeScript  
 - 🔹 **Institutional Web Ecosystem** — CMS · LMS · 9,700+ users  
+
+<picture> 
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" /> <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+</picture>
